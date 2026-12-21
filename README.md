@@ -12,8 +12,33 @@ There's some edge case behavior I haven't fully figured out yet, so if you encou
 
 Pull requests on all my PSO work are welcome! :) I would like to complete these tools but don't have time at the moment.
 
-http://sharnoth.com/psodevwiki/dreamcast/gsl
+[support me on kofi!](https://ko-fi.com/T6T41O9SO)
 
-http://sharnoth.com/psodevwiki/format/gsl
+Below are backups of reverse-engineered specs of various formats and protocols taken from the now offline Sharnoth PSO Developers wiki, which used to be here: http://sharnoth.com/psodevwiki/
 
-[![ko-fi](https://www.ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/T6T41O9SO)
+## Networking
+[Protocol](https://github.com/choogiesaur/pso-utils/blob/main/dev_wiki_specs/Sharnoth_Networking_Protocol.pdf)
+
+[Messages](https://github.com/choogiesaur/pso-utils/blob/main/dev_wiki_specs/Sharnoth_Networking_Messages.pdf)
+
+[Detailed Message Flow](https://github.com/choogiesaur/pso-utils/blob/main/dev_wiki_specs/Sharnoth_Detailed_Message_Flow.pdf)
+## File Formats
+[AFS](https://github.com/choogiesaur/pso-utils/blob/main/dev_wiki_specs/Sharnoth_AFS_Format.pdf)
+
+[Quest Meta Data and Object Code (bin)](https://github.com/choogiesaur/pso-utils/blob/main/dev_wiki_specs/Sharnoth_Quest_Meta_Data_(bin).pdf)
+
+[Quest Map Data (dat)](https://github.com/choogiesaur/pso-utils/blob/main/dev_wiki_specs/Sharnoth_Quest_Map_Data_(dat).pdf)
+
+[Ninja (nj)](https://github.com/choogiesaur/pso-utils/blob/main/dev_wiki_specs/Sharnoth_NJ_Format.pdf)
+
+[REL](https://github.com/choogiesaur/pso-utils/blob/main/dev_wiki_specs/Sharnoth_REL_Format.pdf)
+
+[GSL Archive (gsl)](https://github.com/choogiesaur/pso-utils/blob/main/dev_wiki_specs/Sharnoth_GSL_Format.pdf)
+
+[BML Archive](https://github.com/choogiesaur/pso-utils/blob/main/dev_wiki_specs/Sharnoth_BML_Format.pdf)
+## Encryption and Compression
+[PRS Compression](https://github.com/choogiesaur/pso-utils/blob/main/dev_wiki_specs/Sharnoth_PRS_Compression.pdf)
+## Assets
+[Client Overview](https://github.com/choogiesaur/pso-utils/blob/main/dev_wiki_specs/Sharnoth_Assets_Client.pdf)
+
+[Server Overview](https://github.com/choogiesaur/pso-utils/blob/main/dev_wiki_specs/Sharnoth_Assets_Server.pdf)
