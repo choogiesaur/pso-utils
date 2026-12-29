@@ -17,28 +17,28 @@ Pull requests on all my PSO work are welcome! :) I would like to complete these 
 Below are backups of reverse-engineered specs of various formats and protocols taken from the now offline Sharnoth PSO Developers wiki, which used to be here: http://sharnoth.com/psodevwiki/
 
 ## Networking
-[Protocol](https://github.com/choogiesaur/pso-utils/blob/main/dev_wiki_specs/Sharnoth_Networking_Protocol.pdf)
+[Protocol](https://github.com/choogiesaur/pso-utils/blob/main/specs/Sharnoth_Networking_Protocol.pdf)
 
-[Messages](https://github.com/choogiesaur/pso-utils/blob/main/dev_wiki_specs/Sharnoth_Networking_Messages.pdf)
+[Messages](https://github.com/choogiesaur/pso-utils/blob/main/specs/Sharnoth_Networking_Messages.pdf)
 
-[Detailed Message Flow](https://github.com/choogiesaur/pso-utils/blob/main/dev_wiki_specs/Sharnoth_Detailed_Message_Flow.pdf)
+[Detailed Message Flow](https://github.com/choogiesaur/pso-utils/blob/main/specs/Sharnoth_Detailed_Message_Flow.pdf)
 ## File Formats
-[AFS](https://github.com/choogiesaur/pso-utils/blob/main/dev_wiki_specs/Sharnoth_AFS_Format.pdf)
+[AFS](https://github.com/choogiesaur/pso-utils/blob/main/specs/Sharnoth_AFS_Format.pdf)
 
-[Quest Meta Data and Object Code (bin)](https://github.com/choogiesaur/pso-utils/blob/main/dev_wiki_specs/Sharnoth_Quest_Meta_Data_(bin).pdf)
+[Quest Meta Data and Object Code (bin)](https://github.com/choogiesaur/pso-utils/blob/main/specs/Sharnoth_Quest_Meta_Data_(bin).pdf)
 
-[Quest Map Data (dat)](https://github.com/choogiesaur/pso-utils/blob/main/dev_wiki_specs/Sharnoth_Quest_Map_Data_(dat).pdf)
+[Quest Map Data (dat)](https://github.com/choogiesaur/pso-utils/blob/main/specs/Sharnoth_Quest_Map_Data_(dat).pdf)
 
-[Ninja (nj)](https://github.com/choogiesaur/pso-utils/blob/main/dev_wiki_specs/Sharnoth_NJ_Format.pdf)
+[Ninja (nj)](https://github.com/choogiesaur/pso-utils/blob/main/specs/Sharnoth_NJ_Format.pdf)
 
-[REL](https://github.com/choogiesaur/pso-utils/blob/main/dev_wiki_specs/Sharnoth_REL_Format.pdf)
+[REL](https://github.com/choogiesaur/pso-utils/blob/main/specs/Sharnoth_REL_Format.pdf)
 
-[GSL Archive (gsl)](https://github.com/choogiesaur/pso-utils/blob/main/dev_wiki_specs/Sharnoth_GSL_Format.pdf)
+[GSL Archive (gsl)](https://github.com/choogiesaur/pso-utils/blob/main/specs/Sharnoth_GSL_Format.pdf)
 
-[BML Archive](https://github.com/choogiesaur/pso-utils/blob/main/dev_wiki_specs/Sharnoth_BML_Format.pdf)
+[BML Archive](https://github.com/choogiesaur/pso-utils/blob/main/specs/Sharnoth_BML_Format.pdf)
 ## Encryption and Compression
-[PRS Compression](https://github.com/choogiesaur/pso-utils/blob/main/dev_wiki_specs/Sharnoth_PRS_Compression.pdf)
+[PRS Compression](https://github.com/choogiesaur/pso-utils/blob/main/specs/Sharnoth_PRS_Compression.pdf)
 ## Assets
-[Client Overview](https://github.com/choogiesaur/pso-utils/blob/main/dev_wiki_specs/Sharnoth_Assets_Client.pdf)
+[Client Overview](https://github.com/choogiesaur/pso-utils/blob/main/specs/Sharnoth_Assets_Client.pdf)
 
-[Server Overview](https://github.com/choogiesaur/pso-utils/blob/main/dev_wiki_specs/Sharnoth_Assets_Server.pdf)
+[Server Overview](https://github.com/choogiesaur/pso-utils/blob/main/specs/Sharnoth_Assets_Server.pdf)
