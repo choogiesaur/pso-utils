@@ -5,6 +5,7 @@ These tools were made for the Gamecube version of PSO. Due to small differences 
 
 - GSL - Archive format usually containing 2D textures to be applied to 3D models
 - BML - Archive format containing assets for in-game enemies and items, including textures, 3D models, and animations 
+- quest_util - Put a download quest onto a GameCube PSO memory card (encrypted to the player's serial), plus helpers to import .gci saves into a card image and to grow a card
 
 Please delve into each tool's folder for specific usage.
 
