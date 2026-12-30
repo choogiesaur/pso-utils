@@ -22,11 +22,27 @@ No third-party dependencies; Tkinter ships with CPython.
 """
 from __future__ import annotations
 
+import io
 import os
 import struct
 import threading
 from dataclasses import dataclass, field
-from typing import Callable, Optional
+from typing import Callable, Optional, Union
+
+# A repack replacement source: a path on disk, or the file's bytes in memory.
+ReplacementSource = Union[str, "os.PathLike[str]", bytes, bytearray]
+
+
+def _src_size(src: ReplacementSource) -> int:
+    if isinstance(src, (bytes, bytearray)):
+        return len(src)
+    return os.path.getsize(src)
+
+
+def _open_src(src: ReplacementSource):
+    if isinstance(src, (bytes, bytearray)):
+        return io.BytesIO(src)
+    return open(src, "rb")
 
 # On disc the magic word is the four bytes C2 33 9F 3D at offset 0x1C. Read
 # big-endian that is 0xC2339F3D. (GCRebuilder reads it little-endian and so
@@ -286,8 +302,9 @@ class GameCubeImage:
     # -- repack (full rebuild) -------------------------------------------- #
     def plan_repack(self, replacements: Optional[dict] = None) -> "RepackPlan":
         """Compute the new on-disc layout for a rebuild. `replacements` maps an
-        FST index to a source file path; those files take their new size and
-        every file is relaid out, so files may grow freely.
+        FST index to a source: a file path, or the file's bytes in memory. Those
+        files take their new size and every file is relaid out, so files may grow
+        freely.
 
         Mirrors GCRebuilder's Rebuild/ReGenTOC: the system area (boot header,
         apploader, DOL, FST) is preserved verbatim, user files are placed in
@@ -295,12 +312,12 @@ class GameCubeImage:
         """
         replacements = replacements or {}
         data_start = align_up(self.fst_offset + self.fst_size)
-        items: list[tuple[FstEntry, int, int, Optional[str]]] = []
+        items: list[tuple[FstEntry, int, int, Optional[ReplacementSource]]] = []
         pos = data_start
         # addressRebuild: original on-disc order
         for e in sorted(self.files(), key=lambda e: e.offset):
             src = replacements.get(e.index)
-            new_size = os.path.getsize(src) if src else e.size
+            new_size = _src_size(src) if src is not None else e.size
             items.append((e, pos, new_size, src))
             pos = align_up(pos + new_size)
         return RepackPlan(data_start=data_start, items=items, total_len=pos)
@@ -333,7 +350,7 @@ class GameCubeImage:
                     out.write(bytes(new_off - written))
                     written = new_off
                 if src is not None:
-                    with open(src, "rb") as sf:
+                    with _open_src(src) as sf:
                         copied = _copy_stream(sf, out, new_size)
                 else:
                     src_f.seek(entry.offset)

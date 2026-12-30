@@ -33,3 +33,9 @@ test/
 # Vim generated files #
 #######################
 *.un
+
+# Python / OS cruft #
+#####################
+__pycache__/
+*.pyc
+.DS_Store
